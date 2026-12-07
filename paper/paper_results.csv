@@ -1,0 +1,20 @@
+method,item,stage,paper_value,note
+model,"N(A,hit)",counts,3,paper part_b_1: 3 attempts from A
+model,"P(B|A,hit)",model,0.6667,paper part_b_1
+model,"P(END|A,hit)",model,0.333,paper part_b_1
+model,"N(B,stick)",counts,2,paper part_b_1: 2 attempts from B
+model,V(A),sweep 1,-0.333,paper part_b_1
+model,V(B),sweep 1,0,paper part_b_1
+model,V(C),sweep 1,0,paper part_b_1
+model,V(D),sweep 1,0,paper part_b_1
+model,V(E),sweep 1,0,paper part_b_1
+model,V(A),sweep 2,-0.333,paper part_b_1
+mc,V(C),pass 1,0,paper part_b_2
+mc,V(D),pass 1,0,paper part_b_2
+mc,V(E),pass 1,0,paper part_b_2
+td,V(A),final,-0.1400,paper part_b_2
+td,V(B),final,-0.181,"PAPER ERROR on part_b_2: a zero was dropped (-0.181 written for -0.0181); the program value -0.0181 is correct"
+td,V(C),final,0,paper part_b_2
+td,V(D),final,0,paper part_b_2
+td,V(E),final,0,paper part_b_2
+q,"Q(A,hit)",pass 1 game 4 step 1,-0.08,"paper part_b_3: -0.1 + 0.1*(0 + 0.1 + 0.1) = -0.08, max over B = max(0.1, 0)"
