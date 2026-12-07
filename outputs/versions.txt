@@ -1,0 +1,4 @@
+python 3.12.6
+gymnasium 1.4.0
+numpy 2.5.5
+env: Blackjack-v1, natural=False, sab=False

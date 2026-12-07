@@ -1,0 +1,92 @@
+[
+  {
+    "seed": 11,
+    "games": 100,
+    "model_sweeps": 6,
+    "model_converged": true,
+    "states_seen": 96,
+    "states_policy_action_unobserved": 0,
+    "states_missing_successor": 0,
+    "cutoffs": 0
+  },
+  {
+    "seed": 11,
+    "games": 1000,
+    "model_sweeps": 12,
+    "model_converged": true,
+    "states_seen": 243,
+    "states_policy_action_unobserved": 0,
+    "states_missing_successor": 0,
+    "cutoffs": 0
+  },
+  {
+    "seed": 11,
+    "games": 10000,
+    "model_sweeps": 11,
+    "model_converged": true,
+    "states_seen": 280,
+    "states_policy_action_unobserved": 0,
+    "states_missing_successor": 0,
+    "cutoffs": 0
+  },
+  {
+    "seed": 22,
+    "games": 100,
+    "model_sweeps": 6,
+    "model_converged": true,
+    "states_seen": 116,
+    "states_policy_action_unobserved": 0,
+    "states_missing_successor": 0,
+    "cutoffs": 0
+  },
+  {
+    "seed": 22,
+    "games": 1000,
+    "model_sweeps": 10,
+    "model_converged": true,
+    "states_seen": 245,
+    "states_policy_action_unobserved": 0,
+    "states_missing_successor": 0,
+    "cutoffs": 0
+  },
+  {
+    "seed": 22,
+    "games": 10000,
+    "model_sweeps": 11,
+    "model_converged": true,
+    "states_seen": 280,
+    "states_policy_action_unobserved": 0,
+    "states_missing_successor": 0,
+    "cutoffs": 0
+  },
+  {
+    "seed": 33,
+    "games": 100,
+    "model_sweeps": 5,
+    "model_converged": true,
+    "states_seen": 118,
+    "states_policy_action_unobserved": 0,
+    "states_missing_successor": 0,
+    "cutoffs": 0
+  },
+  {
+    "seed": 33,
+    "games": 1000,
+    "model_sweeps": 11,
+    "model_converged": true,
+    "states_seen": 247,
+    "states_policy_action_unobserved": 0,
+    "states_missing_successor": 0,
+    "cutoffs": 0
+  },
+  {
+    "seed": 33,
+    "games": 10000,
+    "model_sweeps": 11,
+    "model_converged": true,
+    "states_seen": 280,
+    "states_policy_action_unobserved": 0,
+    "states_missing_successor": 0,
+    "cutoffs": 0
+  }
+]

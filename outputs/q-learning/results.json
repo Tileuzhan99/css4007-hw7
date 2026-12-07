@@ -1,0 +1,155 @@
+[
+  {
+    "phase": "training",
+    "train_seed": 11,
+    "policy": "Q-learning eps=0.2",
+    "eval_seed": "",
+    "games": 50000,
+    "cutoffs": 0,
+    "mean_reward": -0.1464
+  },
+  {
+    "phase": "training",
+    "train_seed": 11,
+    "policy": "Q-learning eps=0.0",
+    "eval_seed": "",
+    "games": 50000,
+    "cutoffs": 0,
+    "mean_reward": -0.08424
+  },
+  {
+    "phase": "training",
+    "train_seed": 22,
+    "policy": "Q-learning eps=0.2",
+    "eval_seed": "",
+    "games": 50000,
+    "cutoffs": 0,
+    "mean_reward": -0.1519
+  },
+  {
+    "phase": "training",
+    "train_seed": 22,
+    "policy": "Q-learning eps=0.0",
+    "eval_seed": "",
+    "games": 50000,
+    "cutoffs": 0,
+    "mean_reward": -0.08014
+  },
+  {
+    "phase": "training",
+    "train_seed": 33,
+    "policy": "Q-learning eps=0.2",
+    "eval_seed": "",
+    "games": 50000,
+    "cutoffs": 0,
+    "mean_reward": -0.14708
+  },
+  {
+    "phase": "training",
+    "train_seed": 33,
+    "policy": "Q-learning eps=0.0",
+    "eval_seed": "",
+    "games": 50000,
+    "cutoffs": 0,
+    "mean_reward": -0.07548
+  },
+  {
+    "phase": "evaluation",
+    "train_seed": 11,
+    "policy": "baseline hit<20",
+    "eval_seed": 1011,
+    "wins": 2962,
+    "losses": 6462,
+    "draws": 576,
+    "cutoffs": 0,
+    "mean_reward": -0.35
+  },
+  {
+    "phase": "evaluation",
+    "train_seed": 11,
+    "policy": "Q-learning eps=0.2 (frozen, greedy)",
+    "eval_seed": 1011,
+    "wins": 4204,
+    "losses": 4894,
+    "draws": 902,
+    "cutoffs": 0,
+    "mean_reward": -0.069
+  },
+  {
+    "phase": "evaluation",
+    "train_seed": 11,
+    "policy": "Q-learning eps=0.0 (frozen, greedy)",
+    "eval_seed": 1011,
+    "wins": 4102,
+    "losses": 4900,
+    "draws": 998,
+    "cutoffs": 0,
+    "mean_reward": -0.0798
+  },
+  {
+    "phase": "evaluation",
+    "train_seed": 22,
+    "policy": "baseline hit<20",
+    "eval_seed": 1022,
+    "wins": 2935,
+    "losses": 6481,
+    "draws": 584,
+    "cutoffs": 0,
+    "mean_reward": -0.3546
+  },
+  {
+    "phase": "evaluation",
+    "train_seed": 22,
+    "policy": "Q-learning eps=0.2 (frozen, greedy)",
+    "eval_seed": 1022,
+    "wins": 4209,
+    "losses": 4847,
+    "draws": 944,
+    "cutoffs": 0,
+    "mean_reward": -0.0638
+  },
+  {
+    "phase": "evaluation",
+    "train_seed": 22,
+    "policy": "Q-learning eps=0.0 (frozen, greedy)",
+    "eval_seed": 1022,
+    "wins": 4161,
+    "losses": 4909,
+    "draws": 930,
+    "cutoffs": 0,
+    "mean_reward": -0.0748
+  },
+  {
+    "phase": "evaluation",
+    "train_seed": 33,
+    "policy": "baseline hit<20",
+    "eval_seed": 1033,
+    "wins": 2950,
+    "losses": 6496,
+    "draws": 554,
+    "cutoffs": 0,
+    "mean_reward": -0.3546
+  },
+  {
+    "phase": "evaluation",
+    "train_seed": 33,
+    "policy": "Q-learning eps=0.2 (frozen, greedy)",
+    "eval_seed": 1033,
+    "wins": 4178,
+    "losses": 4941,
+    "draws": 881,
+    "cutoffs": 0,
+    "mean_reward": -0.0763
+  },
+  {
+    "phase": "evaluation",
+    "train_seed": 33,
+    "policy": "Q-learning eps=0.0 (frozen, greedy)",
+    "eval_seed": 1033,
+    "wins": 4227,
+    "losses": 4877,
+    "draws": 896,
+    "cutoffs": 0,
+    "mean_reward": -0.065
+  }
+]
